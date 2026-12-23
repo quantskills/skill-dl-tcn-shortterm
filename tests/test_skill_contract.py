@@ -26,7 +26,8 @@ def test_skill_frontmatter_and_progressive_references() -> None:
     )
     frontmatter = {key.strip(): value.strip() for key, value in frontmatter.items()}
 
-    assert set(frontmatter) == {"name", "description"}
+    assert set(frontmatter) == {"name", "description", "license"}
+    assert frontmatter["license"] == "GPL-3.0-only"
     assert frontmatter["name"] == "skill-dl-tcn-shortterm"
     for trigger in (
         "Temporal Convolutional Network",
