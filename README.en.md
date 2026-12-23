@@ -19,3 +19,9 @@ This is a QuantSkills community project. It is intended for research and educati
 The repository contributors maintain the project. QuantSkills publication maintenance is performed by [abgyjaguo](https://github.com/abgyjaguo).
 
 Reviewed source commit: `9411104d04dd2e03867d59f610f4f60d08eb3f40`
+
+## Distribution and maintenance
+
+This distribution uses [GPL-3.0-only](LICENSE). Third-party data and dependencies retain their own terms. The QuantSkills release is maintained by [abgyjaguo](https://github.com/abgyjaguo).
+
+[Runtime instructions for Cursor, Claude Code, Codex, Hermes and OpenClaw](agents/portable-loader.md)
